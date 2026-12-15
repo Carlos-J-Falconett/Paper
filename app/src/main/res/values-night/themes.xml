@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Paper" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/paper_background</item>
+        <item name="android:statusBarColor">@color/paper_chrome</item>
+        <item name="android:navigationBarColor">@color/paper_chrome</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

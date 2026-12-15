@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <!-- Only include connection settings in cloud backup when end-to-end device encryption is active. -->
+    <!-- Only the paths included below are copied: tokens, books, library and covers stay out. -->
+    <cloud-backup disableIfNoEncryptionCapabilities="true">
+        <include domain="file" path="datastore/" />
+        <include domain="sharedpref" path="paper_connection_backup.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="datastore/" />
+        <include domain="sharedpref" path="paper_connection_backup.xml" />
+    </device-transfer>
+</data-extraction-rules>

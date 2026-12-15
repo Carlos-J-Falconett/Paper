@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Back up DataStore preferences (server URL, settings) and backup-restorable connection
+         state only. Everything else (the hardware-bound Keystore ciphertext in
+         paper_secure_tokens.xml, books/, library/, covers/) is left out by not being included:
+         lint rejects excludes of paths outside the includes, and they blocked release builds. -->
+    <include domain="file" path="datastore/" />
+    <include domain="sharedpref" path="paper_connection_backup.xml" />
+</full-backup-content>

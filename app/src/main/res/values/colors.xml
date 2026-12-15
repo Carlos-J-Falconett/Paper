@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper_background">#EEEDE8</color>
+    <color name="paper_chrome">#F2F1EC</color>
+    <color name="paper_cover">#F6F5F0</color>
+    <color name="paper_ink">#1A1A1A</color>
+</resources>

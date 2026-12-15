@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Vintage closed black book centered inside the 66dp adaptive icon safe zone (21..87) -->
+    <!-- Soft shadow under book -->
+    <path
+        android:fillColor="#D9D8D2"
+        android:pathData="M34,82 L77,82 L77,84.5 L34,84.5 Z" />
+    <!-- Top page block (cream edge visible above cover) -->
+    <path
+        android:fillColor="#EEEDE8"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="1.5"
+        android:pathData="M34,27 L73,27 L73,32 L34,32 Z" />
+    <!-- Page edge lines -->
+    <path
+        android:strokeColor="#4A4A47"
+        android:strokeWidth="0.7"
+        android:pathData="M37,29.5 L71,29.5" />
+    <!-- Spine rounded edge -->
+    <path
+        android:fillColor="#111111"
+        android:pathData="M31,30 C31,28 32.5,27 34.5,27 L39,27 L39,82 L34.5,82 C32.5,82 31,80.5 31,78.5 Z" />
+    <!-- Main black vintage cloth cover -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M38,31 L75,31 C76.1,31 77,31.9 77,33 L77,80 C77,81.1 76.1,82 75,82 L38,82 Z" />
+    <!-- Spine hinge groove -->
+    <path
+        android:strokeColor="#4A4A47"
+        android:strokeWidth="1.0"
+        android:pathData="M39,31 L39,82" />
+    <!-- Spine raised horizontal bands -->
+    <path
+        android:strokeColor="#B8923A"
+        android:strokeWidth="1.1"
+        android:pathData="M31.5,39 L38.5,39 M31.5,48 L38.5,48 M31.5,64 L38.5,64 M31.5,73 L38.5,73" />
+    <!-- Embossed blind-stamped frame on front cover -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E6D7A6"
+        android:strokeWidth="1.0"
+        android:pathData="M43,36 L72,36 L72,77 L43,77 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#B8923A"
+        android:strokeWidth="0.6"
+        android:pathData="M45.5,38.5 L69.5,38.5 L69.5,74.5 L45.5,74.5 Z" />
+    <!-- Centered vintage decorative ornament on cover -->
+    <path
+        android:fillColor="#E6D7A6"
+        android:pathData="M57.5,47 L61.5,52 L57.5,57 L53.5,52 Z" />
+    <path
+        android:strokeColor="#E6D7A6"
+        android:strokeWidth="1.0"
+        android:pathData="M49,63 L66,63 M52,66.5 L63,66.5" />
+    <!-- Rust ribbon bookmark peeking from bottom -->
+    <path
+        android:fillColor="#9A4A33"
+        android:pathData="M61,82 L65.5,82 L65.5,87 L63.25,85 L61,87 Z" />
+</vector>

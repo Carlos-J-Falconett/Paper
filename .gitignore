@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Android Studio / IDE
+.idea/
+*.iml
+local.properties
+paper.local.properties
+.DS_Store
+captures/
+.cxx/
+*.jks
+*.keystore
+
+# Logs
+*.log
+.kotlin/
+
+# Local working files (kept on this computer, not in the repository)
+HANDOFF.md
+00-port-spec-README.md
+0[1-8]-*.md
+parked/
+relay-attachments/

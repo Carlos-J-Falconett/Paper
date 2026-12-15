@@ -1,0 +1,6 @@
+# Copy this file to `paper.local.properties` (gitignored; never overwritten by Android Studio)
+# to bake your personal Media Server URL and device token into local builds so fresh installs
+# and full reinstalls connect automatically without re-entering them.
+#
+# paper.serverUrl=https://your-pc.your-tailnet.ts.net
+# paper.serverToken=YOUR_DEVICE_TOKEN_HERE
